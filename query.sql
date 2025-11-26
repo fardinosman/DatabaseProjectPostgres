@@ -1,0 +1,1 @@
+SELECT brand, model, color ,price from cars
